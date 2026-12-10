@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- CanalGetDriverInfo: the can4vscp example has the correct baud rate codes, flags and links, the format template is valid XML, and the text says that the XML is not encoded
 - Removed icon in sidebar (3dc76da)
 - Added dark theme (1ca20d0)
 - Added example for 'number' flag (8b925e1)
