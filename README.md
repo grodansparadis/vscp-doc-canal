@@ -26,3 +26,10 @@ The library is licensed under [the  MIT License](https://opensource.org/licenses
 Viewable/downloadable documentation is [here](https://docs.vscp.org/#canal)
 
 [filename](./bottom_copyright.md ':include')
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-doc-canal.pdf](https://github.com/grodansparadis/vscp-doc-canal/releases/download/docs-latest/vscp-doc-canal.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [tools/README.md](tools/README.md).

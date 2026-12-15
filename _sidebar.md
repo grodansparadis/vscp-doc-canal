@@ -42,3 +42,5 @@
  * [VSCP Javascript lib.](https://grodansparadis.gitbooks.io/the-vscp-javascript-library/)
  * [VSCP ux](https://www.vscp.org/docs/html5/doku.php)
  * [General VSCP wiki](https://www.vscp.org/wiki/doku.php)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscp-doc-canal/releases/download/docs-latest/vscp-doc-canal.pdf)
