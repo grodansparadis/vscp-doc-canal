@@ -1,5 +1,7 @@
 # ![](/assets/logo_100.png)
 
+**Documentation:** <https://grodansparadis.github.io/vscp-doc-canal/>
+
 # CANAL - CAN Abstraction Layer
 
 Author 2000-2020 Åke Hedman, [Grodans Paradis AB](http://www.grodansparadis.com), &lt;[akhe@grodansparadis.com](mailto:akhe@grodansparadis.com)&gt;
